@@ -149,7 +149,7 @@
 147,1,Tanner Hudson,CIN,TB,TE,2500
 148,1,Braelon Allen,NYJ,TEN,RB,4700
 149,1,Dan Villari,LAR,SF,TE,2500
-150,1,Anthony Richardson Sr.,IND,BAL,QB,4900
+150,1,Anthony Richardson,IND,BAL,QB,4900
 151,1,Jaxon Smith-Njigba,SEA,NE,WR,7600
 152,1,Bijan Robinson,ATL,PIT,RB,7700
 153,1,Josh Downs,IND,BAL,WR,5200
@@ -963,7 +963,7 @@
 144,2,Tanner Hudson,CIN,HOU,TE,2500
 145,2,Braelon Allen,NYJ,GB,RB,4200
 146,2,Dan Villari,LAR,NYG,TE,2500
-147,2,Anthony Richardson Sr.,IND,KC,QB,4000
+147,2,Anthony Richardson,IND,KC,QB,4000
 148,2,Jaxon Smith-Njigba,SEA,ARI,WR,8100
 149,2,Bijan Robinson,ATL,CAR,RB,8200
 150,2,Josh Downs,IND,KC,WR,5400
@@ -1767,7 +1767,7 @@
 144,3,Tanner Hudson,CIN,PIT,TE,2500
 145,3,Braelon Allen,NYJ,DET,RB,4400
 146,3,Dan Villari,LAR,DEN,TE,2500
-147,3,Anthony Richardson Sr.,IND,HOU,QB,4000
+147,3,Anthony Richardson,IND,HOU,QB,4000
 148,3,Jaxon Smith-Njigba,SEA,WAS,WR,8600
 149,3,Bijan Robinson,ATL,GB,RB,8700
 150,3,Josh Downs,IND,HOU,WR,5700
@@ -2581,7 +2581,7 @@
 145,4,Tanner Hudson,CIN,JAX,TE,2500
 146,4,Braelon Allen,NYJ,CHI,RB,5200
 147,4,Dan Villari,LAR,PHI,TE,2500
-148,4,Anthony Richardson Sr.,IND,WAS,QB,4000
+148,4,Anthony Richardson,IND,WAS,QB,4000
 149,4,Jaxon Smith-Njigba,SEA,LAC,WR,9100
 150,4,Bijan Robinson,ATL,NO,RB,8700
 151,4,Josh Downs,IND,WAS,WR,5800
@@ -3502,7 +3502,7 @@
 142,5,Tanner Hudson,CIN,MIA,TE,2500
 143,5,Braelon Allen,NYJ,CLE,RB,5400
 144,5,Dan Villari,LAR,BUF,TE,2500
-145,5,Anthony Richardson Sr.,IND,PIT,QB,4000
+145,5,Anthony Richardson,IND,PIT,QB,4000
 146,5,Jaxon Smith-Njigba,SEA,SF,WR,8800
 147,5,Bijan Robinson,ATL,BAL,RB,8700
 148,5,Josh Downs,IND,PIT,WR,6000
@@ -4258,7 +4258,7 @@
 127,6,Tyson Bagent,CHI,ATL,QB,4700
 128,6,Braelon Allen,NYJ,NE,RB,5700
 129,6,Dan Villari,LAR,ARI,TE,2500
-130,6,Anthony Richardson Sr.,IND,TEN,QB,4000
+130,6,Anthony Richardson,IND,TEN,QB,4000
 131,6,Jaxon Smith-Njigba,SEA,DEN,WR,8600
 132,6,Bijan Robinson,ATL,CHI,RB,8700
 133,6,Josh Downs,IND,TEN,WR,5800
@@ -4989,7 +4989,7 @@
 131,7,Tanner Hudson,CIN,BAL,TE,2500
 132,7,Braelon Allen,NYJ,MIA,RB,5900
 133,7,Dan Villari,LAR,LV,TE,2500
-134,7,Anthony Richardson Sr.,IND,MIN,QB,4000
+134,7,Anthony Richardson,IND,MIN,QB,4000
 135,7,Jaxon Smith-Njigba,SEA,KC,WR,8600
 136,7,Bijan Robinson,ATL,SF,RB,8500
 137,7,Josh Downs,IND,MIN,WR,5600
@@ -5709,7 +5709,7 @@
 125,8,Tanner Hudson,CIN,TEN,TE,2500
 126,8,Braelon Allen,NYJ,LV,RB,6100
 127,8,Dan Villari,LAR,LAC,TE,2500
-128,8,Anthony Richardson Sr.,IND,JAX,QB,4000
+128,8,Anthony Richardson,IND,JAX,QB,4000
 129,8,Jaxon Smith-Njigba,SEA,CHI,WR,9100
 130,8,Bijan Robinson,ATL,TB,RB,8500
 131,8,Josh Downs,IND,JAX,WR,5300
@@ -6431,7 +6431,7 @@
 135,9,Tanner Hudson,CIN,ATL,TE,2500
 136,9,Braelon Allen,NYJ,KC,RB,6300
 137,9,Dan Villari,LAR,WAS,TE,2500
-138,9,Anthony Richardson Sr.,IND,DAL,QB,4000
+138,9,Anthony Richardson,IND,DAL,QB,4000
 139,9,Jaxon Smith-Njigba,SEA,ARI,WR,9300
 140,9,Bijan Robinson,ATL,CIN,RB,8200
 141,9,Josh Downs,IND,DAL,WR,5100
@@ -7198,7 +7198,7 @@
 134,10,Tanner Hudson,CIN,PIT,TE,2500
 135,10,Braelon Allen,NYJ,BUF,RB,5400
 136,10,Dan Villari,LAR,ARI,TE,2500
-137,10,Anthony Richardson Sr.,IND,MIA,QB,4400
+137,10,Anthony Richardson,IND,MIA,QB,4400
 138,10,Jaxon Smith-Njigba,SEA,LV,WR,9300
 139,10,Bijan Robinson,ATL,KC,RB,8200
 140,10,Josh Downs,IND,MIA,WR,4700
@@ -7893,7 +7893,7 @@
 111,11,Tyson Bagent,CHI,NO,QB,4000
 112,11,Tanner Hudson,CIN,WAS,TE,2500
 113,11,Braelon Allen,NYJ,LAC,RB,4900
-114,11,Anthony Richardson Sr.,IND,HOU,QB,4000
+114,11,Anthony Richardson,IND,HOU,QB,4000
 115,11,Josh Downs,KC,ARI,WR,5100
 116,11,Quintin Morris,JAX,NYG,TE,2500
 117,11,Dylan Laube,LV,DEN,RB,4000
@@ -8591,7 +8591,7 @@
 146,12,Tanner Hudson,CIN,NO,TE,2500
 147,12,Braelon Allen,NYJ,MIA,RB,5000
 148,12,Dan Villari,LAR,GB,TE,2500
-149,12,Anthony Richardson Sr.,IND,NYG,QB,4800
+149,12,Anthony Richardson,IND,NYG,QB,4800
 150,12,Jaxon Smith-Njigba,SEA,SF,WR,9100
 151,12,Bijan Robinson,ATL,MIN,RB,7700
 152,12,Josh Downs,KC,BUF,WR,4700
@@ -10133,7 +10133,7 @@
 135,14,Tanner Hudson,CIN,KC,TE,2500
 136,14,Braelon Allen,NYJ,DEN,RB,5200
 137,14,Dan Villari,LAR,SF,TE,2500
-138,14,Anthony Richardson Sr.,IND,PHI,QB,5300
+138,14,Anthony Richardson,IND,PHI,QB,5300
 139,14,Jaxon Smith-Njigba,SEA,NYG,WR,9400
 140,14,Bijan Robinson,ATL,CLE,RB,7700
 141,14,Josh Downs,KC,CIN,WR,4900
@@ -10919,7 +10919,7 @@
 146,15,Tanner Hudson,CIN,CAR,TE,2500
 147,15,Braelon Allen,NYJ,ARI,RB,5500
 148,15,Dan Villari,LAR,DAL,TE,2500
-149,15,Anthony Richardson Sr.,IND,TEN,QB,5500
+149,15,Anthony Richardson,IND,TEN,QB,5500
 150,15,Jaxon Smith-Njigba,SEA,PHI,WR,9600
 151,15,Bijan Robinson,ATL,WAS,RB,7700
 152,15,Josh Downs,KC,NE,WR,5200
@@ -11607,3 +11607,844 @@
 834,15,Odell Beckham Jr.,MIN,DET,WR,3000
 835,15,Ko Kieft,TB,NO,TE,2500
 836,15,Tyler Ott,WAS,ATL,TE,2500
+0,16,Pharaoh Brown,IND,CIN,TE,2500
+1,16,Mitchell Fraboni,DEN,BUF,TE,2500
+2,16,Tyler Conklin,DET,NYG,TE,2500
+3,16,Lamar Jackson,BAL,CLE,QB,6300
+4,16,Carson Wentz,MIN,WAS,QB,4000
+5,16,Hunter Henry,NE,NYJ,TE,4000
+6,16,Kaleb Johnson,GB,CHI,RB,4500
+7,16,Mark Andrews,BAL,CLE,TE,3900
+8,16,Josh Jacobs,GB,CHI,RB,6300
+9,16,Jared Goff,DET,NYG,QB,6400
+10,16,Kene Nwangwu,NYJ,NE,RB,4000
+11,16,Andrew Beck,NYJ,NE,RB,4000
+12,16,Christian Watson,GB,CHI,WR,6900
+13,16,De'Zhaun Stribling,SF,KC,WR,4300
+14,16,Justice Hill,BAL,CLE,RB,5200
+15,16,Jake Browning,LAC,MIA,QB,4000
+16,16,Dalton Schultz,HOU,PHI,TE,3200
+17,16,Jelani Woods,NYJ,NE,TE,2500
+18,16,George Holani,SEA,LAR,RB,4000
+19,16,Hendon Hooker,TEN,LV,QB,4000
+20,16,Kalif Raymond,CHI,GB,WR,3600
+21,16,Devin Duvernay,BAL,CLE,WR,3000
+22,16,Easton Stick,TB,ATL,QB,4000
+23,16,Dayton Wade,MIN,WAS,WR,3000
+24,16,Jackson Hawes,BUF,DEN,TE,2500
+25,16,Tre Watson,MIA,LAC,TE,2500
+26,16,Jaleel McLaughlin,LAC,MIA,RB,4000
+27,16,Brock Bowers,LV,TEN,TE,6800
+28,16,Nick Mullens,SEA,LAR,QB,4000
+29,16,Irvin Charles,SEA,LAR,WR,3000
+30,16,K.J. Osborn,TEN,LV,WR,3000
+31,16,Cooper Kupp,SEA,LAR,WR,4100
+32,16,Aaron Jones,MIN,WAS,RB,5600
+33,16,Geno Smith,NYJ,NE,QB,5400
+34,16,Samaje Perine,CIN,IND,RB,5500
+35,16,Braxton Berrios,NYG,DET,WR,3000
+36,16,Wesley Grimes,SF,KC,WR,3000
+37,16,Ben Skowronek,PIT,CAR,WR,3000
+38,16,Dalen Cambre,NYG,DET,WR,3000
+39,16,Michael Carter,TEN,LV,RB,4000
+40,16,Deebo Samuel,SF,KC,WR,5500
+41,16,Quinshon Judkins,CLE,BAL,RB,5200
+42,16,David Montgomery,HOU,PHI,RB,4000
+43,16,Tyren Montgomery,TEN,LV,WR,3000
+44,16,Tony Pollard,TEN,LV,RB,7200
+45,16,Saquon Barkley,PHI,HOU,RB,5600
+46,16,Drew Lock,SEA,LAR,QB,4000
+47,16,Christian Kirk,SF,KC,WR,3000
+48,16,James Proche II,TEN,LV,WR,3000
+49,16,Nick Westbrook,IND,CIN,WR,3000
+50,16,Kenny Pickett,CAR,PIT,QB,4000
+51,16,Nikko Remigio,HOU,PHI,WR,3000
+52,16,Jarrett Stidham,DEN,BUF,QB,4000
+53,16,Mo Alie-Cox,IND,CIN,TE,2500
+54,16,A.J. Brown,NE,NYJ,WR,3000
+55,16,Dean Patterson IV,TB,ATL,WR,3000
+56,16,Lil'Jordan Humphrey,DEN,BUF,WR,3000
+57,16,TJ Hockenson,MIN,WAS,TE,4600
+58,16,Tyler Warren,IND,CIN,TE,4200
+59,16,Dallas Goedert,PHI,HOU,TE,4100
+60,16,Adonai Mitchell,NYJ,NE,WR,4500
+61,16,Alec Ingold,LAC,MIA,RB,4000
+62,16,Stephen Carlson,CHI,GB,TE,2500
+63,16,Matthew Stafford,LAR,SEA,QB,5400
+64,16,Alex Bachman,LAR,SEA,WR,3000
+65,16,Ronnie Rivers,LAR,SEA,RB,4000
+66,16,Davante Adams,LAR,SEA,WR,6600
+67,16,Kirk Cousins,MIN,WAS,QB,5900
+68,16,William Wagner,CIN,IND,TE,2500
+69,16,Trey McBride,ARI,NO,TE,6500
+70,16,DeeJay Dallas,MIN,WAS,RB,4000
+71,16,Kedon Slovis,ARI,NO,QB,4700
+72,16,Isaiah Davis,NYJ,NE,RB,4000
+73,16,Tyrod Taylor,GB,CHI,QB,4000
+74,16,Skylar Thompson,BAL,CLE,QB,4000
+75,16,Sam Darnold,SEA,LAR,QB,5800
+76,16,Brian Robinson,ATL,TB,RB,5500
+77,16,KaVontae Turpin,DAL,JAX,WR,3000
+78,16,Jalen Cropper,NO,ARI,WR,3000
+79,16,Malachi Corley,CLE,BAL,WR,3000
+80,16,Josh Johnson,ARI,NO,QB,4000
+81,16,Mike Evans,SF,KC,WR,5800
+82,16,Zach Wilson,NO,ARI,QB,4000
+83,16,Parker Washington,JAX,DAL,WR,6700
+84,16,Sterling Shepard,NYJ,NE,WR,3000
+85,16,Shane Buechele,IND,CIN,QB,4000
+86,16,Olamide Zaccheaus,ATL,TB,WR,3000
+87,16,Mac Jones,SF,KC,QB,4500
+88,16,Jonnu Smith,GB,CHI,TE,3000
+89,16,Christian McCaffrey,SF,KC,RB,8500
+90,16,Joe Mixon,SEA,LAR,RB,5100
+91,16,Eric Saubert,SEA,LAR,TE,2500
+92,16,Reggie Virgil,ARI,NO,WR,4300
+93,16,Jalen Royals,KC,SF,WR,3000
+94,16,Austin Ekeler,WAS,MIN,RB,4800
+95,16,Lance Mason,NE,NYJ,TE,2500
+96,16,Antonio Williams,WAS,MIN,WR,4600
+97,16,Jerry Jeudy,CLE,BAL,WR,3300
+98,16,Tanner Arkin,GB,CHI,TE,2500
+99,16,Cam Ward,TEN,LV,QB,6100
+100,16,Jeshaun Jones,MIN,WAS,WR,3000
+101,16,Greg Dulcich,MIA,LAC,TE,3200
+102,16,Mack Hollins,NE,NYJ,WR,4000
+103,16,Roman Hemby,LV,TEN,RB,4000
+104,16,Ty Pezza,BAL,CLE,TE,2500
+105,16,Ameer Abdullah,JAX,DAL,RB,4100
+106,16,Sam Ehlinger,DEN,BUF,QB,4000
+107,16,Xavier Restrepo,TEN,LV,WR,4100
+108,16,James Winchester,KC,SF,TE,2500
+109,16,C.J. Stroud,HOU,PHI,QB,6700
+110,16,British Brooks,HOU,PHI,RB,4000
+111,16,Matt Hibner,BAL,CLE,TE,2500
+112,16,Jeff Caldwell,KC,SF,WR,3000
+113,16,Max Hurleman,PIT,CAR,WR,3000
+114,16,Clayton Tune,BUF,DEN,QB,4000
+115,16,Kentrel Bullock,CIN,IND,RB,4000
+116,16,Phillip Dorsett II,ARI,NO,WR,3000
+117,16,Andy Dalton,ATL,TB,QB,4600
+118,16,Alvin Kamara,NO,ARI,RB,4800
+119,16,Josh Oliver,MIN,WAS,TE,2500
+120,16,Johnny Mundt,PHI,HOU,TE,2500
+121,16,Trey Benson,ARI,NO,RB,4000
+122,16,Blake Corum,LAR,SEA,RB,7200
+123,16,Rasheen Ali,BAL,CLE,RB,4000
+124,16,Brennan Presley,LAR,SEA,WR,3000
+125,16,Brock Lampe,BUF,DEN,RB,4000
+126,16,Joshua Pitsenberger,HOU,PHI,RB,4000
+127,16,Malik Benson,LV,TEN,WR,3000
+128,16,Audric Estime,NO,ARI,RB,4300
+129,16,Omari Evans,KC,SF,WR,3000
+130,16,Tyrell Shavers,BUF,DEN,WR,3000
+131,16,Jordan Addison,MIN,WAS,WR,5100
+132,16,Drake Dabney,GB,CHI,TE,2500
+133,16,Ben Sims,SEA,LAR,TE,2500
+134,16,Noah Thomas,CIN,IND,WR,3000
+135,16,AJ Henning,MIA,LAC,WR,3000
+136,16,Chig Okonkwo,WAS,MIN,TE,3800
+137,16,Christopher Brooks,GB,CHI,RB,4800
+138,16,Kalel Mullings,TEN,LV,RB,4000
+139,16,Colson Yankoff,WAS,MIN,TE,2500
+140,16,Jameis Winston,NYG,DET,QB,4300
+141,16,Rachaad White,WAS,MIN,RB,4300
+142,16,Brandon Aiyuk,WAS,MIN,WR,3500
+143,16,Brenden Bates,JAX,DAL,TE,2500
+144,16,Emmett Johnson,KC,SF,RB,5700
+145,16,Javonte Williams,DAL,JAX,RB,6600
+146,16,Tyson Bagent,CHI,GB,QB,4000
+147,16,Tanner Hudson,CIN,IND,TE,2500
+148,16,Braelon Allen,NYJ,NE,RB,5600
+149,16,Anthony Richardson,IND,CIN,QB,5500
+150,16,Jaxon Smith-Njigba,SEA,LAR,WR,9000
+151,16,Bijan Robinson,ATL,TB,RB,7500
+152,16,Josh Downs,KC,SF,WR,5200
+153,16,Quintin Morris,JAX,DAL,TE,2500
+154,16,Dylan Laube,LV,TEN,RB,4000
+155,16,Kevin Coleman,MIA,LAC,WR,3600
+156,16,Jaden Bradley,WAS,MIN,WR,3000
+157,16,Jalon Daniels,TB,ATL,QB,4000
+158,16,Cade Otton,TB,ATL,TE,3800
+159,16,Juwan Johnson,NO,ARI,TE,3600
+160,16,Tory Horton,SEA,LAR,WR,3000
+161,16,Tutu Atwell,LAR,SEA,WR,3000
+162,16,Adam Randall,BAL,CLE,RB,4000
+163,16,Jimmy Horn,CLE,BAL,WR,3000
+164,16,Jahmyr Gibbs,DET,NYG,RB,9800
+165,16,Blake Whiteheart,CLE,BAL,TE,2500
+166,16,Arian Smith,NYJ,NE,WR,3000
+167,16,Ted Hurst III,TB,ATL,WR,4400
+168,16,Brevyn Spann-Ford,DAL,JAX,TE,2800
+169,16,Efton Chism,NE,NYJ,WR,3300
+170,16,Stephen Gosnell,BUF,DEN,WR,3000
+171,16,Luke Musgrave,GB,CHI,TE,2500
+172,16,Lew Nichols,PIT,CAR,RB,4000
+173,16,Corey Kiner,NE,NYJ,RB,4300
+174,16,Malachi Fields,NYG,DET,WR,4100
+175,16,Mitchell Evans,CAR,PIT,TE,2700
+176,16,Zach Horton,LAR,SEA,TE,2500
+177,16,Jake Bobo,SEA,LAR,WR,3000
+178,16,Britain Covey,PHI,HOU,WR,3000
+179,16,Nick Muse,ATL,TB,TE,2500
+180,16,Myles Montgomery,NE,NYJ,RB,4000
+181,16,Chandler Brayboy,NE,NYJ,WR,3000
+182,16,Jashaun Corbin,DAL,JAX,RB,4000
+183,16,Carson Beck,ARI,NO,QB,4700
+184,16,Kayshon Boutte,HOU,PHI,WR,3400
+185,16,Elijah Moore,PHI,HOU,WR,3100
+186,16,Nick Singleton,TEN,LV,RB,4200
+187,16,Caden Prieskorn,CIN,IND,TE,2500
+188,16,Max Bredeson,MIN,WAS,RB,4000
+189,16,Nate Carter,KC,SF,RB,4000
+190,16,Jordan Mason,MIN,WAS,RB,5100
+191,16,Tank Dell,HOU,PHI,WR,4100
+192,16,Jalen Coker,CAR,PIT,WR,5400
+193,16,Josh Cameron,JAX,DAL,WR,4700
+194,16,Ladd McConkey,LAC,MIA,WR,6100
+195,16,Bub Means,ARI,NO,WR,3000
+196,16,Tejhaun Palmer,LAC,MIA,WR,3000
+197,16,Tank Bigsby,PHI,HOU,RB,5100
+198,16,Kyle Williams,NE,NYJ,WR,3100
+199,16,Dominic Lovett,DET,NYG,WR,3000
+200,16,Jaylin Noel,HOU,PHI,WR,3000
+201,16,Josh Whyle,GB,CHI,TE,2500
+202,16,Tip Reiman,ARI,NO,TE,2500
+203,16,Jaxson Dart,NYG,DET,QB,4000
+204,16,Cade Stover,HOU,PHI,TE,2500
+205,16,Dee Eskridge,MIN,WAS,WR,3000
+206,16,Lake McRee,PIT,CAR,TE,2500
+207,16,Bhayshul Tuten,JAX,DAL,RB,7100
+208,16,Kyren Williams,LAR,SEA,RB,5400
+209,16,Dane Key,DEN,BUF,WR,3000
+210,16,Brandon Smith,PIT,CAR,WR,3000
+211,16,Jordan Hudson,DAL,JAX,WR,3000
+212,16,Jake Haener,NYG,DET,QB,4000
+213,16,Pat Freiermuth,PIT,CAR,TE,3500
+214,16,Kaelon Black,SF,KC,RB,4500
+215,16,Tahj Brooks,CIN,IND,RB,4500
+216,16,Trebor Pena,JAX,DAL,WR,3000
+217,16,Max Klare,LAR,SEA,TE,2800
+218,16,Skyler Bell,BUF,DEN,WR,3000
+219,16,Baker Mayfield,TB,ATL,QB,5500
+220,16,Dylan Drummond,ATL,TB,WR,3000
+221,16,Michael Penix Jr.,ATL,TB,QB,4000
+222,16,Jack Strand,ATL,TB,QB,4000
+223,16,CJ Williams,JAX,DAL,WR,3000
+224,16,Alec Pierce,IND,CIN,WR,3000
+225,16,Moliki Matavao,NO,ARI,TE,2500
+226,16,Chris Olave,NO,ARI,WR,6900
+227,16,Zay Flowers,BAL,CLE,WR,7200
+228,16,Michael Mayer,LV,TEN,TE,2800
+229,16,Tyjae Spears,TEN,LV,RB,4500
+230,16,Zaire Mitchell-Paden,CLE,BAL,TE,2500
+231,16,Saints,NO,ARI,DST,3200
+232,16,Seahawks,SEA,LAR,DST,3300
+233,16,Zavion Thomas,CHI,GB,WR,3000
+234,16,Brenen Thompson,LAC,MIA,WR,3000
+235,16,Will Howard,PIT,CAR,QB,4000
+236,16,Travis Hunter,JAX,DAL,WR,3000
+237,16,Isaiah Likely,NYG,DET,TE,5800
+238,16,Will Levis,NYJ,NE,QB,4000
+239,16,Cade Klubnik,NYJ,NE,QB,4400
+240,16,Tyler Scott,LAR,SEA,WR,3000
+241,16,Brady Cook,MIA,LAC,QB,4000
+242,16,Nick DeGennaro,WAS,MIN,WR,3000
+243,16,Sam Hartman,WAS,MIN,QB,4000
+244,16,Chimere Dike,TEN,LV,WR,3000
+245,16,Jacob De Jesus,SEA,LAR,RB,4000
+246,16,Ahmani Marshall,CAR,PIT,RB,4000
+247,16,Kyle Dixon,NE,NYJ,WR,3000
+248,16,Payne Durham,TB,ATL,TE,2500
+249,16,Jayden Higgins,HOU,PHI,WR,3000
+250,16,Tay Martin,DET,NYG,WR,3000
+251,16,Jameson Williams,DET,NYG,WR,6700
+252,16,Cole Turner,MIA,LAC,TE,2500
+253,16,Omarion Hampton,LAC,MIA,RB,6100
+254,16,Andrew Armstrong,KC,SF,WR,3000
+255,16,Cody White,MIN,WAS,WR,3000
+256,16,Brian Thomas,JAX,DAL,WR,3400
+257,16,Dallen Bentley,DEN,BUF,TE,2500
+258,16,Princeton Fant,DAL,JAX,TE,2500
+259,16,Giants,NYG,DET,DST,2300
+260,16,Buccaneers,TB,ATL,DST,3100
+261,16,Makai Lemon,PHI,HOU,WR,4500
+262,16,Isaac TeSlaa,DET,NYG,WR,3400
+263,16,Seth McGowan,IND,CIN,RB,4800
+264,16,Jimmy Holiday,KC,SF,WR,3000
+265,16,Joe Fagnano,BAL,CLE,QB,4000
+266,16,Sam Roush,CHI,GB,TE,3300
+267,16,Johnny Wilson,PHI,HOU,WR,3000
+268,16,Matthew Golden,GB,CHI,WR,7000
+269,16,David Martin-Robinson,TEN,LV,TE,2500
+270,16,Sean Tucker,TB,ATL,RB,5900
+271,16,Nate Boerkircher,JAX,DAL,TE,2500
+272,16,DJ Herman,MIA,LAC,RB,4000
+273,16,Bauer Sharp,TB,ATL,TE,2500
+274,16,Davon Booth,IND,CIN,RB,4000
+275,16,Xavier Guillory,CLE,BAL,WR,3000
+276,16,Thomas Yassmin,GB,CHI,TE,2500
+277,16,Jake Ferguson,DAL,JAX,TE,3300
+278,16,Bryce Lance,NO,ARI,WR,3000
+279,16,Austin Trammell,JAX,DAL,WR,3000
+280,16,Jared Wiley,KC,SF,TE,2500
+281,16,Colbie Young,CIN,IND,WR,3000
+282,16,Justin Fields,KC,SF,QB,4500
+283,16,Patrick Mahomes,KC,SF,QB,6000
+284,16,Dont'e Thornton,LV,TEN,WR,3000
+285,16,Eli Stowers,PHI,HOU,TE,2900
+286,16,Konata Mumpfield,LAR,SEA,WR,4600
+287,16,Carson Steele,PHI,HOU,RB,4000
+288,16,Raiders,LV,TEN,DST,2800
+289,16,Jets,NYJ,NE,DST,2600
+290,16,Zachariah Branch,ATL,TB,WR,3400
+291,16,Savion Williams,GB,CHI,WR,3500
+292,16,Commanders,WAS,MIN,DST,2400
+293,16,Joel Wilson,TEN,LV,TE,2500
+294,16,Will Pauling,SF,KC,WR,3000
+295,16,Rocco Underwood,PHI,HOU,TE,2500
+296,16,Simi Fehoko,ARI,NO,WR,3500
+297,16,Keon Coleman,BUF,DEN,WR,3200
+298,16,Lucas Scott,BAL,CLE,RB,4000
+299,16,Ben Mann,NYG,DET,TE,2500
+300,16,Ben Sinnott,WAS,MIN,TE,2800
+301,16,Carter Runyon,LV,TEN,TE,2500
+302,16,Salvon Ahmed,CHI,GB,RB,4000
+303,16,Bryce Oliver,HOU,PHI,WR,3000
+304,16,Dak Prescott,DAL,JAX,QB,6800
+305,16,Brandon Allen,NE,NYJ,QB,4000
+306,16,Ja'Mori Maclin,BUF,DEN,WR,3000
+307,16,Terrell Jennings,NE,NYJ,RB,4000
+308,16,AJ Barner,SEA,LAR,TE,3900
+309,16,Dameon Pierce,CHI,GB,RB,4000
+310,16,Joe Royer,CLE,BAL,TE,2500
+311,16,Thomas Odukoya,KC,SF,TE,2500
+312,16,CJ Donaldson,NO,ARI,RB,4000
+313,16,Joey Aguilar,ARI,NO,QB,4000
+314,16,Darnell Washington,PIT,CAR,TE,3000
+315,16,Roman Wilson,PIT,CAR,WR,3200
+316,16,Jalen Hurts,PHI,HOU,QB,4000
+317,16,Cedrick Wilson,DET,NYG,WR,3000
+318,16,Jordan Whittington,LAR,SEA,WR,3000
+319,16,Jalin Hyatt,NYG,DET,WR,3000
+320,16,Gunner Olszewski,NYG,DET,WR,3000
+321,16,Dohnte Meyers,CIN,IND,WR,3000
+322,16,LeQuint Allen,JAX,DAL,RB,4000
+323,16,Troy Franklin,DEN,BUF,WR,3400
+324,16,Nikola Kalinic,CHI,GB,TE,2500
+325,16,Cowboys,DAL,JAX,DST,2600
+326,16,John Michael Gyllenborg,KC,SF,TE,2500
+327,16,Ty Chandler,NO,ARI,RB,4000
+328,16,Mark Redman,GB,CHI,TE,2500
+329,16,Sean Clifford,CIN,IND,QB,4000
+330,16,Evan Svoboda,NO,ARI,TE,2500
+331,16,Sam Howell,DAL,JAX,QB,4000
+332,16,Panthers,CAR,PIT,DST,2600
+333,16,Owen Wright,LV,TEN,RB,4000
+334,16,Messiah Swinson,CAR,PIT,TE,2500
+335,16,Jayden Reed,GB,CHI,WR,3000
+336,16,Isiah Pacheco,DET,NYG,RB,5300
+337,16,Kendall Milton,CIN,IND,RB,4000
+338,16,Jonathon Brooks,CAR,PIT,RB,4700
+339,16,Drew Allar,PIT,CAR,QB,4000
+340,16,Bryce Young,CAR,PIT,QB,6500
+341,16,Devin Culp,MIN,WAS,TE,2500
+342,16,Ryan Miller,NE,NYJ,WR,3000
+343,16,Pat Bryant,DEN,BUF,WR,5100
+344,16,Jonathan Mingo,DAL,JAX,WR,3000
+345,16,DeMario Douglas,NE,NYJ,WR,4800
+346,16,Kolbe Katsis,DEN,BUF,WR,3000
+347,16,Ja'Marr Chase,CIN,IND,WR,8300
+348,16,Jake Tonges,SF,KC,TE,2500
+349,16,Jordan Waters,LAR,SEA,RB,4000
+350,16,Hassan Haskins,CLE,BAL,RB,4000
+351,16,Marlin Klein,HOU,PHI,TE,2500
+352,16,Evan Engram,DEN,BUF,TE,2700
+353,16,Rashod Bateman,BAL,CLE,WR,3200
+354,16,Stetson Bennett IV,LAR,SEA,QB,4000
+355,16,Julian Hill,NE,NYJ,TE,2500
+356,16,Andrei Iosivas,CIN,IND,WR,3300
+357,16,Kaden Davis,CHI,GB,WR,3000
+358,16,Taylen Green,CLE,BAL,QB,4000
+359,16,Jeremy Ruckert,NYJ,NE,TE,2500
+360,16,Tyler Allgeier,ARI,NO,RB,5100
+361,16,Case Keenum,CHI,GB,QB,4000
+362,16,Broncos,DEN,BUF,DST,2500
+363,16,Carter Bradley,JAX,DAL,QB,4000
+364,16,Cedric Tillman,NO,ARI,WR,3000
+365,16,Michael Wortham,JAX,DAL,WR,3000
+366,16,Rams,LAR,SEA,DST,2800
+367,16,Austin Reed,BAL,CLE,QB,4000
+368,16,Jalen Brooks,ARI,NO,WR,3000
+369,16,Eagles,PHI,HOU,DST,2400
+370,16,Jaguars,JAX,DAL,DST,2900
+371,16,Daniel Bellinger,TEN,LV,TE,2700
+372,16,Jahdae Walker,CHI,GB,WR,3000
+373,16,Tre Harris,LAC,MIA,WR,4100
+374,16,Derius Davis,LAC,MIA,WR,3100
+375,16,Ke'Shawn Williams,ARI,NO,WR,3000
+376,16,Jack Endries,CIN,IND,TE,2500
+377,16,Eric Rivers Jr.,TB,ATL,WR,3000
+378,16,Will Kacmarek,MIA,LAC,TE,2500
+379,16,Chip Trayanum,NYJ,NE,RB,4000
+380,16,Fernando Mendoza,LV,TEN,QB,5700
+381,16,Haynes King,CAR,PIT,QB,4000
+382,16,Kaytron Allen,MIA,LAC,RB,4400
+383,16,Ja'Kobi Lane,BAL,CLE,WR,3700
+384,16,Amon-Ra St. Brown,DET,NYG,WR,8400
+385,16,Dyami Brown,WAS,MIN,WR,3000
+386,16,Ricky White III,SEA,LAR,WR,3000
+387,16,Jadarian Price,SEA,LAR,RB,4000
+388,16,Xavier Gipson,NYG,DET,WR,3000
+389,16,Ian Thomas,LV,TEN,TE,2500
+390,16,Jordyn Tyson,NO,ARI,WR,4700
+391,16,Noah Gray,KC,SF,TE,2900
+392,16,Mike Gesicki,CIN,IND,TE,3000
+393,16,Jordan Moore,CIN,IND,WR,3000
+394,16,Casey Washington,CAR,PIT,WR,3000
+395,16,Brevin Jordan,HOU,PHI,TE,2500
+396,16,Phil Mafah,NYG,DET,RB,4000
+397,16,Drake London,ATL,TB,WR,6400
+398,16,Brock Purdy,SF,KC,QB,7000
+399,16,Josh Cuevas,BAL,CLE,TE,2500
+400,16,Luke Schoonmaker,DAL,JAX,TE,2500
+401,16,Tyler Huntley,BAL,CLE,QB,4000
+402,16,Patrick Herbert,LAC,MIA,TE,2500
+403,16,Caleb Lohner,DEN,BUF,TE,2500
+404,16,Tom Kennedy,DET,NYG,WR,3000
+405,16,James Cook,BUF,DEN,RB,7700
+406,16,Tanner McKee,PHI,HOU,QB,4500
+407,16,Jack Bech,LV,TEN,WR,4000
+408,16,Craig Reynolds,TB,ATL,RB,4000
+409,16,Ashton Dulin,IND,CIN,WR,3200
+410,16,Reggie Gilliam,NE,NYJ,RB,4000
+411,16,Riley Nowakowski,PIT,CAR,RB,4000
+412,16,Cardinals,ARI,NO,DST,2400
+413,16,Ravens,BAL,CLE,DST,2900
+414,16,Garrett Greene,TB,ATL,WR,3000
+415,16,Kyle Pitts,ATL,TB,TE,4300
+416,16,Jason Brownlee,LV,TEN,WR,3000
+417,16,Darren Waller,CAR,PIT,TE,3400
+418,16,Zay Jones,ARI,NO,WR,3000
+419,16,Brayden Willis,SF,KC,TE,2500
+420,16,Theo Johnson,NYG,DET,TE,2500
+421,16,Oronde Gadsden,LAC,MIA,TE,2600
+422,16,Jaylin Lane,WAS,MIN,WR,3000
+423,16,Rico Dowdle,PIT,CAR,RB,5000
+424,16,Mitch Tinsley,CIN,IND,WR,3000
+425,16,Antwane Wells Jr.,ATL,TB,WR,3000
+426,16,Kyle Trask,DAL,JAX,QB,4000
+427,16,Cyrus Allen,KC,SF,WR,3400
+428,16,CeeDee Lamb,DAL,JAX,WR,8500
+429,16,Rhamondre Stevenson,NE,NYJ,RB,6300
+430,16,Kylen Granson,TEN,LV,TE,2500
+431,16,Israel Abanikanda,DAL,JAX,RB,4000
+432,16,Kameron Johnson,TB,ATL,WR,3000
+433,16,Charlie Woerner,ATL,TB,TE,2500
+434,16,Montorie Foster Jr.,SEA,LAR,WR,3000
+435,16,George Pickens,DAL,JAX,WR,7500
+436,16,DJ Giddens,IND,CIN,RB,4000
+437,16,Lewis Bond,HOU,PHI,WR,3000
+438,16,Sione Vaki,DET,NYG,RB,4800
+439,16,Isaiah Williams,NYJ,NE,WR,3000
+440,16,Quincy Skinner Jr.,GB,CHI,WR,3000
+441,16,Jaylen Warren,PIT,CAR,RB,6000
+442,16,Scott Matlock,LAC,MIA,RB,4000
+443,16,Roschon Johnson,CHI,GB,RB,4000
+444,16,Dillon Gabriel,CLE,BAL,QB,4000
+445,16,Woody Marks,HOU,PHI,RB,5300
+446,16,Emmanuel Henderson Jr.,SEA,LAR,WR,3000
+447,16,Joshua Palmer,BUF,DEN,WR,3000
+448,16,Chris Bell,MIA,LAC,WR,3700
+449,16,Romeo Doubs,NE,NYJ,WR,3800
+450,16,Tai Felton,MIN,WAS,WR,3000
+451,16,Quez Watkins,IND,CIN,WR,3000
+452,16,Colston Loveland,CHI,GB,TE,5000
+453,16,Luther Burden,CHI,GB,WR,6300
+454,16,Sincere McCormick,SF,KC,RB,4000
+455,16,Behren Morton,NE,NYJ,QB,4600
+456,16,Lucas Krull,DEN,BUF,TE,2500
+457,16,Van Jefferson,WAS,MIN,WR,3000
+458,16,Terrance Ferguson,LAR,SEA,TE,2500
+459,16,Carson Towt,IND,CIN,TE,2500
+460,16,Falcons,ATL,TB,DST,2500
+461,16,Lions,DET,NYG,DST,3200
+462,16,KC Concepcion,CLE,BAL,WR,5300
+463,16,Dolphins,MIA,LAC,DST,2200
+464,16,Jaydon Blue,NO,ARI,RB,4000
+465,16,Quentin Johnston,LAC,MIA,WR,4600
+466,16,Steelers,PIT,CAR,DST,2500
+467,16,Xavier Smith,LAR,SEA,WR,3300
+468,16,Ashton Jeanty,LV,TEN,RB,6400
+469,16,Shawn Bowman,ARI,NO,TE,2500
+470,16,Chase Brown,CIN,IND,RB,6500
+471,16,Cole Payton,PHI,HOU,QB,4000
+472,16,MarShawn Lloyd,GB,CHI,RB,4300
+473,16,Marvin Mims,DEN,BUF,WR,3000
+474,16,Cole Burgess,PIT,CAR,WR,3000
+475,16,Isaac Guerendo,SF,KC,RB,4000
+476,16,Lan Larison,NE,NYJ,RB,4000
+477,16,Teagan Quitoriano,ARI,NO,TE,2500
+478,16,Chris Brazzell II,CAR,PIT,WR,3000
+479,16,Brashard Smith,KC,SF,RB,4000
+480,16,Zach Charbonnet,SEA,LAR,RB,6100
+481,16,Patrick Gurd,LV,TEN,TE,2500
+482,16,Mason Taylor,NYJ,NE,TE,3100
+483,16,Jeremy McNichols,WAS,MIN,RB,4000
+484,16,Devin Neal,WAS,MIN,RB,4000
+485,16,Quentin Moore,WAS,MIN,TE,2500
+486,16,Will Mallory,IND,CIN,TE,2500
+487,16,Kendrick Law,DET,NYG,WR,3000
+488,16,Tyquan Thornton,KC,SF,WR,3000
+489,16,Joshua Simon,CAR,PIT,TE,2500
+490,16,Justin Jefferson,MIN,WAS,WR,8100
+491,16,CJ Dippre,TB,ATL,TE,2500
+492,16,JJ McCarthy,NYG,DET,QB,5300
+493,16,Connor Heyward,LV,TEN,RB,4000
+494,16,Zamir White,NO,ARI,RB,4000
+495,16,Garrett Nussmeier,KC,SF,QB,4000
+496,16,Dalton Kincaid,BUF,DEN,TE,4400
+497,16,Gavin Bartholomew,MIN,WAS,TE,2500
+498,16,James Conner,ARI,NO,RB,4000
+499,16,Ollie Gordon,MIA,LAC,RB,5400
+500,16,Al-Jay Henderson,NYJ,NE,RB,4000
+501,16,Malik Nabers,NYG,DET,WR,6800
+502,16,Rivaldo Fairweather,CHI,GB,TE,2500
+503,16,Ja'seem Reed,CAR,PIT,WR,3000
+504,16,Bills,BUF,DEN,DST,3000
+505,16,Chris Rodriguez,JAX,DAL,RB,4600
+506,16,Luke Grimm,LAC,MIA,WR,3000
+507,16,Packers,GB,CHI,DST,2700
+508,16,Chargers,LAC,MIA,DST,3000
+509,16,Josh Williams,TB,ATL,RB,4900
+510,16,Frank Gore Jr.,BUF,DEN,RB,4000
+511,16,Camden Brown,DAL,JAX,WR,3000
+512,16,E.J. Jenkins,ATL,TB,TE,2500
+513,16,Hayden Rucci,PHI,HOU,TE,2500
+514,16,Kenyon Sadiq,NYJ,NE,TE,2900
+515,16,KeAndre Lambert-Smith,LAC,MIA,WR,3000
+516,16,DeVonta Smith,PHI,HOU,WR,6500
+517,16,Daniel Sobkowicz,HOU,PHI,WR,3000
+518,16,Jordan James,SF,KC,RB,4000
+519,16,Brock Wright,DET,NYG,TE,2500
+520,16,Chris Moore,BAL,CLE,WR,3000
+521,16,Elijah Arroyo,SEA,LAR,TE,2500
+522,16,Skyy Moore,GB,CHI,WR,3000
+523,16,Xavier Worthy,KC,SF,WR,3700
+524,16,Emanuel Wilson,SEA,LAR,RB,5600
+525,16,Will Sheppard,MIA,LAC,WR,3000
+526,16,Sean McKeon,IND,CIN,TE,2500
+527,16,Ulysses Bentley IV,CLE,BAL,RB,4000
+528,16,Thomas Gordon,DET,NYG,TE,2500
+529,16,D.J. Montgomery,IND,CIN,WR,3000
+530,16,Dylan Sampson,CLE,BAL,RB,5400
+531,16,Jack Westover,WAS,MIN,TE,2500
+532,16,Thomas Fidone II,NYG,DET,TE,2500
+533,16,Caleb Williams,CHI,GB,QB,6600
+534,16,Ben VanSumeren,KC,SF,RB,4000
+535,16,Luke Altmyer,DET,NYG,QB,4000
+536,16,Deion Burks,IND,CIN,WR,3100
+537,16,Jam Miller,ATL,TB,RB,4000
+538,16,Jacoby Brissett,BAL,CLE,QB,4800
+539,16,Devin Singletary,NYG,DET,RB,4400
+540,16,Tim Patrick,NYJ,NE,WR,3000
+541,16,Evan Deckers,TB,ATL,TE,2500
+542,16,DJ Moore,BUF,DEN,WR,6200
+543,16,Travis Kelce,KC,SF,TE,5400
+544,16,Texans,HOU,PHI,DST,3500
+545,16,Velus Jones Jr.,SEA,LAR,RB,4600
+546,16,Quentin Skinner,PHI,HOU,WR,3000
+547,16,Titans,TEN,LV,DST,2300
+548,16,Kyle Juszczyk,SF,KC,RB,4000
+549,16,Kimani Vidal,LAC,MIA,RB,4600
+550,16,Robert Henry Jr.,WAS,MIN,RB,4000
+551,16,Vikings,MIN,WAS,DST,3600
+552,16,Kendre Miller,DAL,JAX,RB,4100
+553,16,Xavier Hutchinson,HOU,PHI,WR,4400
+554,16,Tyler Badie,DEN,BUF,RB,4000
+555,16,Grant Finley,NYG,DET,RB,4000
+556,16,CJ Daniels,LAR,SEA,WR,3000
+557,16,Dontae Fleming,NYG,DET,WR,3000
+558,16,Kyle Allen,BUF,DEN,QB,4000
+559,16,Anthony Gould,IND,CIN,WR,3400
+560,16,Brandon Johnson,PIT,CAR,WR,3000
+561,16,Myles Price,MIN,WAS,WR,3600
+562,16,Jonah Coleman,DEN,BUF,RB,6200
+563,16,Kaden Wetjen,PIT,CAR,WR,3000
+564,16,Elijah Sarratt,BAL,CLE,WR,3000
+565,16,Ja'Tavion Sanders,CAR,PIT,TE,2500
+566,16,Shedeur Sanders,CLE,BAL,QB,5200
+567,16,Coleman Owen,GB,CHI,WR,3000
+568,16,Eli Raridon,NE,NYJ,TE,3000
+569,16,Raheim Sanders,CLE,BAL,RB,5000
+570,16,Tyrone Tracy,NYG,DET,RB,4900
+571,16,Malik Washington,MIA,LAC,WR,3000
+572,16,Tyler Higbee,LAR,SEA,TE,3800
+573,16,Evan Hull,ARI,NO,RB,4000
+574,16,Ronnie Bell,ARI,NO,WR,3000
+575,16,Qadir Ismail,CHI,GB,TE,2500
+576,16,Jeremiyah Love,ARI,NO,RB,5300
+577,16,James Mitchell,DAL,JAX,TE,2500
+578,16,Isaiah Bond,CLE,BAL,WR,3000
+579,16,Jawhar Jordan,HOU,PHI,RB,4300
+580,16,Cam Miller,GB,CHI,QB,4000
+581,16,Mitch Trubisky,TEN,LV,QB,4000
+582,16,Harrison Bryant,IND,CIN,TE,2500
+583,16,Jabari Small,DET,NYG,RB,4000
+584,16,Brycen Tremayne,CAR,PIT,WR,3000
+585,16,Jaydn Ott,KC,SF,RB,4000
+586,16,Hayden Large,CHI,GB,TE,2500
+587,16,Julius Chestnut,TEN,LV,RB,4000
+588,16,Dawson Knox,BUF,DEN,TE,2900
+589,16,Joseph Manjack,NYJ,NE,WR,3000
+590,16,Bears,CHI,GB,DST,3100
+591,16,Keaton Mitchell,LAC,MIA,RB,4100
+592,16,Hunter Long,ARI,NO,TE,2500
+593,16,Tommy DeVito,NE,NYJ,QB,5100
+594,16,Patriots,NE,NYJ,DST,3400
+595,16,Joe Milton III,PHI,HOU,QB,4000
+596,16,Max Brosmer,MIN,WAS,QB,4000
+597,16,49ers,SF,KC,DST,3300
+598,16,Michael Bandy,DEN,BUF,WR,3000
+599,16,Jacory Croskey-Merritt,WAS,MIN,RB,5300
+600,16,Brenton Strange,JAX,DAL,TE,3700
+601,16,Mason Rudolph,PIT,CAR,QB,4900
+602,16,Jamaal Pritchett,NYJ,NE,WR,3000
+603,16,Graham Mertz,HOU,PHI,QB,4000
+604,16,Spencer Rattler,NO,ARI,QB,5300
+605,16,Brittain Brown,CHI,GB,RB,4000
+606,16,Luke Farrell,SF,KC,TE,2500
+607,16,Harold Fannin,CLE,BAL,TE,5600
+608,16,Jameson Geers,MIA,LAC,TE,2500
+609,16,Travis Homer,PIT,CAR,RB,4000
+610,16,Harrison Wallace III,ARI,NO,WR,4700
+611,16,Eli Heidenreich,PIT,CAR,RB,4000
+612,16,Treylon Burks,WAS,MIN,WR,3800
+613,16,Erick All Jr.,CIN,IND,TE,2500
+614,16,Cole Kmet,CHI,GB,TE,2500
+615,16,Josh Allen,BUF,DEN,QB,7100
+616,16,Justin Joly,MIA,LAC,TE,2500
+617,16,De'Von Achane,MIA,LAC,RB,4000
+618,16,Jalen Tolbert,MIA,LAC,WR,3000
+619,16,Miles Kitselman,DET,NYG,TE,2500
+620,16,Demarcus Robinson,SF,KC,WR,3800
+621,16,Anthony Tyus III,CAR,PIT,RB,4000
+622,16,Jacob Saylors,DET,NYG,RB,4300
+623,16,Amar Johnson,LAC,MIA,RB,4000
+624,16,Chris Blair,ATL,TB,WR,3200
+625,16,Charlie Kolar,LAC,MIA,TE,2800
+626,16,Anthony Smith,DAL,JAX,WR,3000
+627,16,John FitzPatrick,KC,SF,TE,2500
+628,16,Marquez Valdes-Scantling,DAL,JAX,WR,3000
+629,16,Mike Washington Jr.,LV,TEN,RB,4900
+630,16,Daniel Jones,ATL,TB,QB,4800
+631,16,Jerome Ford,ARI,NO,RB,4000
+632,16,Quinn Ewers,JAX,DAL,QB,4300
+633,16,Bengals,CIN,IND,DST,3400
+634,16,Jalen McMillan,TB,ATL,WR,3800
+635,16,Colts,IND,CIN,DST,2200
+636,16,Tez Johnson,TB,ATL,WR,3000
+637,16,Samori Toure,IND,CIN,WR,3000
+638,16,Darius Cooper,PHI,HOU,WR,3600
+639,16,Drew Ogletree,IND,CIN,TE,2500
+640,16,Mason Tipton,NO,ARI,WR,3000
+641,16,Patrick Murtagh,NO,ARI,TE,2500
+642,16,Riley Leonard,IND,CIN,QB,4000
+643,16,Jalen Reagor,MIA,LAC,WR,3000
+644,16,David Njoku,LAC,MIA,TE,3300
+645,16,Dillon Bell,CLE,BAL,WR,3000
+646,16,Wan'Dale Robinson,TEN,LV,WR,3000
+647,16,Kenneth Walker,KC,SF,RB,7700
+648,16,Malik McClain,NYJ,NE,WR,3000
+649,16,Deshaun Watson,CLE,BAL,QB,4000
+650,16,Chuba Hubbard,CAR,PIT,RB,8200
+651,16,Jaylen Wright,MIA,LAC,RB,4700
+652,16,Tommy Tremble,CAR,PIT,TE,4400
+653,16,Nick Vannett,BAL,CLE,TE,2500
+654,16,Trevor Lawrence,JAX,DAL,QB,6300
+655,16,Carlos Washington Jr.,MIA,LAC,RB,4000
+656,16,Will Shipley,PHI,HOU,RB,4600
+657,16,David Moore,CAR,PIT,WR,3000
+658,16,Michael Burton,CLE,BAL,RB,4000
+659,16,Jordan Watkins,SF,KC,WR,3500
+660,16,Denzel Boston,CLE,BAL,WR,4600
+661,16,Jaylen Waddle,DEN,BUF,WR,4900
+662,16,Rome Odunze,CHI,GB,WR,6100
+663,16,Chiefs,KC,SF,DST,2700
+664,16,Justin Watson,KC,SF,WR,3000
+665,16,Emari Demercado,HOU,PHI,RB,4000
+666,16,Trent Sherfield Sr.,BUF,DEN,WR,3000
+667,16,Grant Calcaterra,PHI,HOU,TE,2500
+668,16,Treyton Welch,NO,ARI,TE,2500
+669,16,Kenny Fletcher Jr.,GB,CHI,TE,2500
+670,16,Justin Herbert,LAC,MIA,QB,5600
+671,16,Matthew Caldwell,LAR,SEA,QB,4000
+672,16,Laquon Treadwell,IND,CIN,WR,3700
+673,16,Davis Allen,LAR,SEA,TE,2500
+674,16,Zach Ertz,PHI,HOU,TE,3100
+675,16,Aidan O'Connell,LV,TEN,QB,4000
+676,16,Vinny Anthony II,ATL,TB,WR,3000
+677,16,Brandin Cooks,SF,KC,WR,3300
+678,16,Nico Collins,HOU,PHI,WR,6400
+679,16,Gregory Desrosiers,LAC,MIA,RB,4000
+680,16,Barion Brown,NO,ARI,WR,3000
+681,16,Dean Connors,LAR,SEA,RB,4000
+682,16,Austin Hooper,ATL,TB,TE,2500
+683,16,Caleb Douglas,MIA,LAC,WR,4400
+684,16,Devaughn Vele,NO,ARI,WR,4200
+685,16,Cody Schrader,DEN,BUF,RB,4000
+686,16,Kurtis Rourke,SF,KC,QB,4000
+687,16,Jahan Dotson,ATL,TB,WR,3900
+688,16,Gunnar Helm,TEN,LV,TE,3700
+689,16,Ray Davis,BUF,DEN,RB,4000
+690,16,Joe Flacco,CIN,IND,QB,4400
+691,16,Tyler Shough,NO,ARI,QB,5800
+692,16,Keenan Allen,SF,KC,WR,4800
+693,16,Joshua Dobbs,DET,NYG,QB,4000
+694,16,Malik Heath,WAS,MIN,WR,3000
+695,16,Jacob Cowing,SF,KC,WR,3100
+696,16,George Kittle,SF,KC,TE,6300
+697,16,Foster Moreau,HOU,PHI,TE,2500
+698,16,Jalen Nailor,LV,TEN,WR,3500
+699,16,Xavier Legette,CAR,PIT,WR,3000
+700,16,Cameron Latu,NE,NYJ,TE,2500
+701,16,Browns,CLE,BAL,DST,2700
+702,16,Davis Mills,HOU,PHI,QB,4000
+703,16,RJ Harvey,DEN,BUF,RB,5200
+704,16,Ben Yurosek,MIN,WAS,TE,2600
+705,16,Marcus Mariota,WAS,MIN,QB,4200
+706,16,Tetairoa McMillan,CAR,PIT,WR,7400
+707,16,Trey Lance,LAC,MIA,QB,4000
+708,16,Kyle Monangai,CHI,GB,RB,6000
+709,16,Bucky Irving,TB,ATL,RB,7400
+710,16,Cam Grandy,CIN,IND,TE,2500
+711,16,Bo Melton,GB,CHI,WR,3000
+712,16,Andrew DePaola,MIN,WAS,TE,2500
+713,16,Khalil Herbert,ATL,TB,RB,4200
+714,16,Chris Manhertz,NYG,DET,TE,2500
+715,16,Tim Jones,JAX,DAL,WR,3000
+716,16,J'Mari Taylor,JAX,DAL,RB,4000
+717,16,Sam LaPorta,DET,NYG,TE,4700
+718,16,JP Richardson,CHI,GB,WR,3000
+719,16,Darnell Mooney,NYG,DET,WR,3100
+720,16,Jamari Thrash,TEN,LV,WR,3000
+721,16,Michael Wilson,ARI,NO,WR,3000
+722,16,J. Michael Sturdivant,GB,CHI,WR,3000
+723,16,Ty Johnson,BUF,DEN,RB,4200
+724,16,Khadarel Hodge,SF,KC,WR,3000
+725,16,Khalil Dinkins,SF,KC,TE,2500
+726,16,Joe Burrow,CIN,IND,QB,6900
+727,16,Colby Parkinson,LAR,SEA,TE,3500
+728,16,Jalen Milroe,SEA,LAR,QB,4000
+729,16,Elijah Higgins,ARI,NO,TE,2500
+730,16,Isaiah Hodgins,PIT,CAR,WR,3000
+731,16,Calvin Austin,NYG,DET,WR,3000
+732,16,Ryan Flournoy,DAL,JAX,WR,3500
+733,16,Seydou Traore,MIA,LAC,TE,2500
+734,16,Patrick Ricard,NYG,DET,RB,4000
+735,16,Pierre Strong,PIT,CAR,RB,4000
+736,16,Travis Etienne,NO,ARI,RB,5800
+737,16,Rashid Shaheed,SEA,LAR,WR,3100
+738,16,Eric Gray,IND,CIN,RB,4000
+739,16,Deven Thompkins,LV,TEN,WR,3000
+740,16,Bam Knight,ARI,NO,RB,4600
+741,16,Hunter Luepke,DAL,JAX,RB,4000
+742,16,Ian Wheeler,LAC,MIA,RB,4000
+743,16,Feleipe Franks,CAR,PIT,TE,2500
+744,16,Tanner Koziol,JAX,DAL,TE,2500
+745,16,Zach Wood,NO,ARI,TE,2500
+746,16,Oscar Delp,NO,ARI,TE,2500
+747,16,Emeka Egbuka,TB,ATL,WR,4900
+748,16,Garrett Wilson,NYJ,NE,WR,6000
+749,16,Mecole Hardman Jr.,IND,CIN,WR,3000
+750,16,Terry McLaurin,WAS,MIN,WR,3000
+751,16,Devontez Walker,BAL,CLE,WR,3000
+752,16,Puka Nacua,LAR,SEA,WR,3000
+753,16,Jordan Love,GB,CHI,QB,6100
+754,16,Adam Prentice,DEN,BUF,RB,4000
+755,16,Nate Adkins,DEN,BUF,TE,2500
+756,16,Jake Briningstool,KC,SF,TE,2500
+757,16,Zavier Scott,CHI,GB,RB,4000
+758,16,Ty Simpson,LAR,SEA,QB,4000
+759,16,Keleki Latu,BUF,DEN,TE,2500
+760,16,Tucker Kraft,GB,CHI,TE,2500
+761,16,DJ Uiagalelei,LAC,MIA,QB,4000
+762,16,Michael Trigg,DAL,JAX,TE,2500
+763,16,Malik Willis,MIA,LAC,QB,5000
+764,16,Derrick Henry,BAL,CLE,RB,6200
+765,16,Theo Wease Jr.,LAC,MIA,WR,3000
+766,16,DK Metcalf,PIT,CAR,WR,5700
+767,16,Brady Russell,SEA,LAR,RB,4000
+768,16,Tylan Wallace,CLE,BAL,WR,3000
+769,16,Drake Maye,NE,NYJ,QB,4000
+770,16,Khalil Shakir,BUF,DEN,WR,5200
+771,16,Luke McCaffrey,WAS,MIN,WR,3000
+772,16,Nick Kallerup,SEA,LAR,TE,2500
+773,16,Stefon Diggs,WAS,MIN,WR,5300
+774,16,Athan Kaliakmanis,WAS,MIN,QB,4000
+775,16,Josh Kattus,MIN,WAS,TE,2500
+776,16,Jonathan Taylor,IND,CIN,RB,6800
+777,16,Courtland Sutton,DEN,BUF,WR,3700
+778,16,Chris Godwin,TB,ATL,WR,3900
+779,16,John Bates,WAS,MIN,TE,2500
+780,16,Carsen Ryan,CLE,BAL,TE,2500
+781,16,Kevin Austin,NO,ARI,WR,3000
+782,16,Kyle McCord,MIA,LAC,QB,4000
+783,16,TreVeyon Henderson,NE,NYJ,RB,4800
+784,16,Elic Ayomanor,TEN,LV,WR,5100
+785,16,David Sills V,TB,ATL,WR,3000
+786,16,AJ Dillon,PHI,HOU,RB,4100
+787,16,Greg Dortch,BUF,DEN,WR,3000
+788,16,Gardner Minshew,ARI,NO,QB,4000
+789,16,Trey Sermon,ATL,TB,RB,4000
+790,16,Kyler Murray,MIN,WAS,QB,4000
+791,16,Jack Stoll,LAR,SEA,TE,2500
+792,16,Bo Nix,DEN,BUF,QB,5600
+793,16,Tee Higgins,CIN,IND,WR,7300
+794,16,John Metchie,CAR,PIT,WR,3400
+795,16,Breece Hall,NYJ,NE,RB,5500
+796,16,Robert Tonyan,PIT,CAR,TE,2500
+797,16,Brady Boyd,MIA,LAC,WR,3000
+798,16,Tre Tucker,LV,TEN,WR,4500
+799,16,Jayden Daniels,WAS,MIN,QB,6200
+800,16,Jakobi Meyers,JAX,DAL,WR,5700
+801,16,Dareke Young,LV,TEN,WR,3000
+802,16,Calvin Ridley,TEN,LV,WR,3600
+803,16,Carnell Tate,TEN,LV,WR,7100
+804,16,Adam Trautman,DEN,BUF,TE,2600
+805,16,Scotty Miller,CHI,GB,WR,3000
+806,16,Germie Bernard,PIT,CAR,WR,4200
+807,16,Isaiah Neyor,GB,CHI,WR,3000
+808,16,Trevor Etienne,CAR,PIT,RB,4000
+809,16,Drew Sample,CIN,IND,TE,2500
+810,16,Josiah Deguara,SF,KC,TE,2500
+811,16,Omar Cooper Jr.,NYJ,NE,WR,5000
+812,16,Ricky Pearsall,SF,KC,WR,3000
+813,16,Lucky Jackson,DET,NYG,WR,3000
+814,16,Damon Bankston,MIN,WAS,RB,4000
+815,16,Rashee Rice,KC,SF,WR,4900
+816,16,Robbie Ouzts,SEA,LAR,RB,4000
+817,16,Michael Pittman Jr.,PIT,CAR,WR,3600
+818,16,Marvin Harrison Jr.,HOU,PHI,WR,4700
+819,16,D'Andre Swift,CHI,GB,RB,6500
+820,16,Tyler Goodson,DAL,JAX,RB,4600
+821,16,Kendrick Bourne,ARI,NO,WR,3000
+822,16,Josh Kelly,HOU,PHI,WR,3000
+823,16,Demond Claiborne,MIN,WAS,RB,4000
+824,16,DeAndre Carter,DET,NYG,WR,3000
+825,16,JK Dobbins,JAX,DAL,RB,5100
+826,16,Kyrese Rowan,NO,ARI,WR,3000
+827,16,Noah Fant,NO,ARI,TE,2600
+828,16,Brett Rypien,LV,TEN,QB,4000
+829,16,Cam Skattebo,NYG,DET,RB,5900
+830,16,Durham Smythe,BAL,CLE,TE,2500
+831,16,Malik Davis,DAL,JAX,RB,4000
+832,16,Cameron Ross,KC,SF,WR,3000
+833,16,Jackson Meeks,DET,NYG,TE,2500
+834,16,Dontayvion Wicks,PHI,HOU,WR,3900
+835,16,Kenny Gainwell,TB,ATL,RB,4000
+836,16,Erik Ezukanma,PHI,HOU,WR,3000
+837,16,Jaren Kanak,TEN,LV,TE,2500
+838,16,Odell Beckham Jr.,MIN,WAS,WR,3000
+839,16,Ko Kieft,TB,ATL,TE,2500
+840,16,Tyler Ott,WAS,MIN,TE,2500
