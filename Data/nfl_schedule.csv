@@ -5642,34 +5642,62 @@
 5640,2026-12-24 07:51:45 EST,12089441cea51add4694cdde98b4a5b7,2027-1-3,16:25,Detroit Lions,Chicago Bears,Detroit Lions,152,Chicago Bears,-181
 5641,2026-12-24 07:51:45 EST,f62dba1e231083f489c391271a1f171c,2027-1-3,20:20,Denver Broncos,New England Patriots,New England Patriots,144,Denver Broncos,-171
 5642,2026-12-24 07:51:45 EST,37bc346543da471e067b695b862ccfe9,2027-1-4,20:15,Houston Texans,Green Bay Packers,Houston Texans,179,Green Bay Packers,-215
-0,2026-12-25 07:26:40 EST,2828c07018dfafbe96aba205809cc7ac,2026-12-25,13:0,Green Bay Packers,Chicago Bears,Green Bay Packers,152,Chicago Bears,-181
-1,2026-12-25 07:26:40 EST,126f27c71e8130ef87de0d137e833d9b,2026-12-25,16:30,Buffalo Bills,Denver Broncos,Denver Broncos,149,Buffalo Bills,-177
-2,2026-12-25 07:26:40 EST,f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-25,20:15,Los Angeles Rams,Seattle Seahawks,Los Angeles Rams,169,Seattle Seahawks,-202
-3,2026-12-25 07:26:40 EST,ca8982dccb6c3ae01525800317287f02,2026-12-26,16:30,Cincinnati Bengals,Indianapolis Colts,Indianapolis Colts,315,Cincinnati Bengals,-399
-4,2026-12-25 07:26:40 EST,cf5cefa5556bcd0156bd394171ef6c8e,2026-12-26,20:0,Washington Commanders,Minnesota Vikings,Washington Commanders,265,Minnesota Vikings,-328
-5,2026-12-25 07:26:40 EST,8fd00347b6d77ce384d83cba814430d7,2026-12-27,13:0,Arizona Cardinals,New Orleans Saints,Arizona Cardinals,233,New Orleans Saints,-285
-6,2026-12-25 07:26:40 EST,bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27,13:0,Tampa Bay Buccaneers,Atlanta Falcons,Atlanta Falcons,129,Tampa Bay Buccaneers,-152
-7,2026-12-25 07:26:40 EST,0f23afce92c2f0af28973c0a7533763e,2026-12-27,13:0,Cleveland Browns,Baltimore Ravens,Cleveland Browns,135,Baltimore Ravens,-160
-8,2026-12-25 07:26:40 EST,74cb0e112d069cdbda1671ae85531f43,2026-12-27,13:0,Carolina Panthers,Pittsburgh Steelers,Pittsburgh Steelers,126,Carolina Panthers,-150
-9,2026-12-25 07:26:40 EST,fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27,13:0,Los Angeles Chargers,Miami Dolphins,Miami Dolphins,174,Los Angeles Chargers,-209
-10,2026-12-25 07:26:40 EST,669a7b568c2a64f9a136dadb0eda1da8,2026-12-27,13:0,New England Patriots,New York Jets,New England Patriots,126,New York Jets,-149
-11,2026-12-25 07:26:40 EST,29425f5c68826d615277cf9be2b82e00,2026-12-27,16:5,Tennessee Titans,Las Vegas Raiders,Tennessee Titans,130,Las Vegas Raiders,-154
-12,2026-12-25 07:26:40 EST,fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27,16:25,San Francisco 49ers,Kansas City Chiefs,Kansas City Chiefs,149,San Francisco 49ers,-177
-13,2026-12-25 07:26:40 EST,b1c4ec04c3398a9efa25492000858384,2026-12-27,20:20,Jacksonville Jaguars,Dallas Cowboys,Dallas Cowboys,171,Jacksonville Jaguars,-204
-14,2026-12-25 07:26:40 EST,ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28,20:15,New York Giants,Detroit Lions,New York Giants,224,Detroit Lions,-273
-15,2026-12-25 07:26:40 EST,be268ce293cf4fad1c0c867a3ca4c257,2026-12-31,20:15,Baltimore Ravens,Cincinnati Bengals,Baltimore Ravens,263,Cincinnati Bengals,-325
-16,2026-12-25 07:26:40 EST,c96a3e9e40569b4ed5a546dff131c61d,2027-1-2,16:30,Washington Commanders,Jacksonville Jaguars,Washington Commanders,341,Jacksonville Jaguars,-437
-17,2026-12-25 07:26:40 EST,67d842cb73300ef923959105698b63bb,2027-1-2,20:0,Kansas City Chiefs,Los Angeles Chargers,Los Angeles Chargers,344,Kansas City Chiefs,-440
-18,2026-12-25 07:26:40 EST,e5dd9cc3fd5452d55c250949e946743d,2027-1-3,13:0,New Orleans Saints,Atlanta Falcons,New Orleans Saints,100,Atlanta Falcons,-118
-19,2026-12-25 07:26:40 EST,d9a186d988a3ede2a33e504f4890fe52,2027-1-3,13:0,Buffalo Bills,Miami Dolphins,Miami Dolphins,900,Buffalo Bills,-1580
-20,2026-12-25 07:26:40 EST,b009f04b4f61b264a5163157c3439dc1,2027-1-3,13:0,Seattle Seahawks,Carolina Panthers,Carolina Panthers,166,Seattle Seahawks,-198
-21,2026-12-25 07:26:40 EST,f2e03f9b857485bb13211ee0f5eb5935,2027-1-3,13:0,Indianapolis Colts,Cleveland Browns,Indianapolis Colts,209,Cleveland Browns,-254
-22,2026-12-25 07:26:40 EST,c8945d476449633912cf51a346ac98ca,2027-1-3,13:0,New York Giants,Dallas Cowboys,New York Giants,123,Dallas Cowboys,-146
-23,2026-12-25 07:26:40 EST,419106b9bcc9f7ef39cfc2d1ee9a3f87,2027-1-3,13:0,Los Angeles Rams,Tampa Bay Buccaneers,Tampa Bay Buccaneers,171,Los Angeles Rams,-205
-24,2026-12-25 07:26:40 EST,bfe51fa0034c9d22a69ffd80e2d717f5,2027-1-3,13:0,Minnesota Vikings,New York Jets,New York Jets,171,Minnesota Vikings,-204
-25,2026-12-25 07:26:40 EST,d0ffa5ed13cbd7610f9176041464404a,2027-1-3,13:0,Pittsburgh Steelers,Tennessee Titans,Tennessee Titans,115,Pittsburgh Steelers,-136
-26,2026-12-25 07:26:40 EST,08abdb683fcb6d77f66baed136f47283,2027-1-3,16:5,Las Vegas Raiders,Arizona Cardinals,Arizona Cardinals,138,Las Vegas Raiders,-163
-27,2026-12-25 07:26:40 EST,e7820b1226edbb1ef1fddce6b20f963d,2027-1-3,16:5,Philadelphia Eagles,San Francisco 49ers,Philadelphia Eagles,950,San Francisco 49ers,-1720
-28,2026-12-25 07:26:40 EST,12089441cea51add4694cdde98b4a5b7,2027-1-3,16:25,Detroit Lions,Chicago Bears,Detroit Lions,152,Chicago Bears,-181
-29,2026-12-25 07:26:40 EST,f62dba1e231083f489c391271a1f171c,2027-1-3,20:20,Denver Broncos,New England Patriots,New England Patriots,145,Denver Broncos,-173
-30,2026-12-25 07:26:40 EST,37bc346543da471e067b695b862ccfe9,2027-1-4,20:15,Houston Texans,Green Bay Packers,Houston Texans,182,Green Bay Packers,-218
+5643,2026-12-25 07:26:40 EST,2828c07018dfafbe96aba205809cc7ac,2026-12-25,13:0,Green Bay Packers,Chicago Bears,Green Bay Packers,152,Chicago Bears,-181
+5644,2026-12-25 07:26:40 EST,126f27c71e8130ef87de0d137e833d9b,2026-12-25,16:30,Buffalo Bills,Denver Broncos,Denver Broncos,149,Buffalo Bills,-177
+5645,2026-12-25 07:26:40 EST,f1af9705dbd2bbe4f1555f080ad06ba2,2026-12-25,20:15,Los Angeles Rams,Seattle Seahawks,Los Angeles Rams,169,Seattle Seahawks,-202
+5646,2026-12-25 07:26:40 EST,ca8982dccb6c3ae01525800317287f02,2026-12-26,16:30,Cincinnati Bengals,Indianapolis Colts,Indianapolis Colts,315,Cincinnati Bengals,-399
+5647,2026-12-25 07:26:40 EST,cf5cefa5556bcd0156bd394171ef6c8e,2026-12-26,20:0,Washington Commanders,Minnesota Vikings,Washington Commanders,265,Minnesota Vikings,-328
+5648,2026-12-25 07:26:40 EST,8fd00347b6d77ce384d83cba814430d7,2026-12-27,13:0,Arizona Cardinals,New Orleans Saints,Arizona Cardinals,233,New Orleans Saints,-285
+5649,2026-12-25 07:26:40 EST,bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27,13:0,Tampa Bay Buccaneers,Atlanta Falcons,Atlanta Falcons,129,Tampa Bay Buccaneers,-152
+5650,2026-12-25 07:26:40 EST,0f23afce92c2f0af28973c0a7533763e,2026-12-27,13:0,Cleveland Browns,Baltimore Ravens,Cleveland Browns,135,Baltimore Ravens,-160
+5651,2026-12-25 07:26:40 EST,74cb0e112d069cdbda1671ae85531f43,2026-12-27,13:0,Carolina Panthers,Pittsburgh Steelers,Pittsburgh Steelers,126,Carolina Panthers,-150
+5652,2026-12-25 07:26:40 EST,fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27,13:0,Los Angeles Chargers,Miami Dolphins,Miami Dolphins,174,Los Angeles Chargers,-209
+5653,2026-12-25 07:26:40 EST,669a7b568c2a64f9a136dadb0eda1da8,2026-12-27,13:0,New England Patriots,New York Jets,New England Patriots,126,New York Jets,-149
+5654,2026-12-25 07:26:40 EST,29425f5c68826d615277cf9be2b82e00,2026-12-27,16:5,Tennessee Titans,Las Vegas Raiders,Tennessee Titans,130,Las Vegas Raiders,-154
+5655,2026-12-25 07:26:40 EST,fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27,16:25,San Francisco 49ers,Kansas City Chiefs,Kansas City Chiefs,149,San Francisco 49ers,-177
+5656,2026-12-25 07:26:40 EST,b1c4ec04c3398a9efa25492000858384,2026-12-27,20:20,Jacksonville Jaguars,Dallas Cowboys,Dallas Cowboys,171,Jacksonville Jaguars,-204
+5657,2026-12-25 07:26:40 EST,ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28,20:15,New York Giants,Detroit Lions,New York Giants,224,Detroit Lions,-273
+5658,2026-12-25 07:26:40 EST,be268ce293cf4fad1c0c867a3ca4c257,2026-12-31,20:15,Baltimore Ravens,Cincinnati Bengals,Baltimore Ravens,263,Cincinnati Bengals,-325
+5659,2026-12-25 07:26:40 EST,c96a3e9e40569b4ed5a546dff131c61d,2027-1-2,16:30,Washington Commanders,Jacksonville Jaguars,Washington Commanders,341,Jacksonville Jaguars,-437
+5660,2026-12-25 07:26:40 EST,67d842cb73300ef923959105698b63bb,2027-1-2,20:0,Kansas City Chiefs,Los Angeles Chargers,Los Angeles Chargers,344,Kansas City Chiefs,-440
+5661,2026-12-25 07:26:40 EST,e5dd9cc3fd5452d55c250949e946743d,2027-1-3,13:0,New Orleans Saints,Atlanta Falcons,New Orleans Saints,100,Atlanta Falcons,-118
+5662,2026-12-25 07:26:40 EST,d9a186d988a3ede2a33e504f4890fe52,2027-1-3,13:0,Buffalo Bills,Miami Dolphins,Miami Dolphins,900,Buffalo Bills,-1580
+5663,2026-12-25 07:26:40 EST,b009f04b4f61b264a5163157c3439dc1,2027-1-3,13:0,Seattle Seahawks,Carolina Panthers,Carolina Panthers,166,Seattle Seahawks,-198
+5664,2026-12-25 07:26:40 EST,f2e03f9b857485bb13211ee0f5eb5935,2027-1-3,13:0,Indianapolis Colts,Cleveland Browns,Indianapolis Colts,209,Cleveland Browns,-254
+5665,2026-12-25 07:26:40 EST,c8945d476449633912cf51a346ac98ca,2027-1-3,13:0,New York Giants,Dallas Cowboys,New York Giants,123,Dallas Cowboys,-146
+5666,2026-12-25 07:26:40 EST,419106b9bcc9f7ef39cfc2d1ee9a3f87,2027-1-3,13:0,Los Angeles Rams,Tampa Bay Buccaneers,Tampa Bay Buccaneers,171,Los Angeles Rams,-205
+5667,2026-12-25 07:26:40 EST,bfe51fa0034c9d22a69ffd80e2d717f5,2027-1-3,13:0,Minnesota Vikings,New York Jets,New York Jets,171,Minnesota Vikings,-204
+5668,2026-12-25 07:26:40 EST,d0ffa5ed13cbd7610f9176041464404a,2027-1-3,13:0,Pittsburgh Steelers,Tennessee Titans,Tennessee Titans,115,Pittsburgh Steelers,-136
+5669,2026-12-25 07:26:40 EST,08abdb683fcb6d77f66baed136f47283,2027-1-3,16:5,Las Vegas Raiders,Arizona Cardinals,Arizona Cardinals,138,Las Vegas Raiders,-163
+5670,2026-12-25 07:26:40 EST,e7820b1226edbb1ef1fddce6b20f963d,2027-1-3,16:5,Philadelphia Eagles,San Francisco 49ers,Philadelphia Eagles,950,San Francisco 49ers,-1720
+5671,2026-12-25 07:26:40 EST,12089441cea51add4694cdde98b4a5b7,2027-1-3,16:25,Detroit Lions,Chicago Bears,Detroit Lions,152,Chicago Bears,-181
+5672,2026-12-25 07:26:40 EST,f62dba1e231083f489c391271a1f171c,2027-1-3,20:20,Denver Broncos,New England Patriots,New England Patriots,145,Denver Broncos,-173
+5673,2026-12-25 07:26:40 EST,37bc346543da471e067b695b862ccfe9,2027-1-4,20:15,Houston Texans,Green Bay Packers,Houston Texans,182,Green Bay Packers,-218
+0,2026-12-26 07:45:18 EST,ca8982dccb6c3ae01525800317287f02,2026-12-26,16:30,Cincinnati Bengals,Indianapolis Colts,Indianapolis Colts,346,Cincinnati Bengals,-444
+1,2026-12-26 07:45:18 EST,cf5cefa5556bcd0156bd394171ef6c8e,2026-12-26,20:0,Washington Commanders,Minnesota Vikings,Washington Commanders,280,Minnesota Vikings,-348
+2,2026-12-26 07:45:18 EST,8fd00347b6d77ce384d83cba814430d7,2026-12-27,13:0,Arizona Cardinals,New Orleans Saints,Arizona Cardinals,225,New Orleans Saints,-274
+3,2026-12-26 07:45:18 EST,bd13d00f06ad222b0a1b6ea4d0add763,2026-12-27,13:0,Tampa Bay Buccaneers,Atlanta Falcons,Atlanta Falcons,144,Tampa Bay Buccaneers,-172
+4,2026-12-26 07:45:18 EST,0f23afce92c2f0af28973c0a7533763e,2026-12-27,13:0,Cleveland Browns,Baltimore Ravens,Cleveland Browns,133,Baltimore Ravens,-157
+5,2026-12-26 07:45:18 EST,74cb0e112d069cdbda1671ae85531f43,2026-12-27,13:0,Carolina Panthers,Pittsburgh Steelers,Pittsburgh Steelers,127,Carolina Panthers,-150
+6,2026-12-26 07:45:18 EST,fe2eb511d4c2da3a8e88b85b4f4e9f7e,2026-12-27,13:0,Los Angeles Chargers,Miami Dolphins,Miami Dolphins,178,Los Angeles Chargers,-213
+7,2026-12-26 07:45:18 EST,669a7b568c2a64f9a136dadb0eda1da8,2026-12-27,13:0,New England Patriots,New York Jets,New England Patriots,128,New York Jets,-152
+8,2026-12-26 07:45:18 EST,29425f5c68826d615277cf9be2b82e00,2026-12-27,16:5,Tennessee Titans,Las Vegas Raiders,Tennessee Titans,132,Las Vegas Raiders,-157
+9,2026-12-26 07:45:18 EST,fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27,16:25,San Francisco 49ers,Kansas City Chiefs,Kansas City Chiefs,132,San Francisco 49ers,-157
+10,2026-12-26 07:45:18 EST,b1c4ec04c3398a9efa25492000858384,2026-12-27,20:20,Jacksonville Jaguars,Dallas Cowboys,Dallas Cowboys,177,Jacksonville Jaguars,-212
+11,2026-12-26 07:45:18 EST,ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28,20:15,New York Giants,Detroit Lions,New York Giants,223,Detroit Lions,-272
+12,2026-12-26 07:45:18 EST,be268ce293cf4fad1c0c867a3ca4c257,2026-12-31,20:15,Baltimore Ravens,Cincinnati Bengals,Baltimore Ravens,266,Cincinnati Bengals,-329
+13,2026-12-26 07:45:18 EST,c96a3e9e40569b4ed5a546dff131c61d,2027-1-2,16:30,Washington Commanders,Jacksonville Jaguars,Washington Commanders,340,Jacksonville Jaguars,-435
+14,2026-12-26 07:45:18 EST,67d842cb73300ef923959105698b63bb,2027-1-2,20:0,Kansas City Chiefs,Los Angeles Chargers,Los Angeles Chargers,344,Kansas City Chiefs,-440
+15,2026-12-26 07:45:18 EST,e5dd9cc3fd5452d55c250949e946743d,2027-1-3,13:0,New Orleans Saints,Atlanta Falcons,New Orleans Saints,-101,Atlanta Falcons,-117
+16,2026-12-26 07:45:18 EST,d9a186d988a3ede2a33e504f4890fe52,2027-1-3,13:0,Buffalo Bills,Miami Dolphins,Miami Dolphins,900,Buffalo Bills,-1580
+17,2026-12-26 07:45:18 EST,b009f04b4f61b264a5163157c3439dc1,2027-1-3,13:0,Seattle Seahawks,Carolina Panthers,Carolina Panthers,162,Seattle Seahawks,-193
+18,2026-12-26 07:45:18 EST,f2e03f9b857485bb13211ee0f5eb5935,2027-1-3,13:0,Indianapolis Colts,Cleveland Browns,Indianapolis Colts,209,Cleveland Browns,-253
+19,2026-12-26 07:45:18 EST,c8945d476449633912cf51a346ac98ca,2027-1-3,13:0,New York Giants,Dallas Cowboys,New York Giants,122,Dallas Cowboys,-144
+20,2026-12-26 07:45:18 EST,419106b9bcc9f7ef39cfc2d1ee9a3f87,2027-1-3,13:0,Los Angeles Rams,Tampa Bay Buccaneers,Tampa Bay Buccaneers,158,Los Angeles Rams,-189
+21,2026-12-26 07:45:18 EST,bfe51fa0034c9d22a69ffd80e2d717f5,2027-1-3,13:0,Minnesota Vikings,New York Jets,New York Jets,171,Minnesota Vikings,-204
+22,2026-12-26 07:45:18 EST,d0ffa5ed13cbd7610f9176041464404a,2027-1-3,13:0,Pittsburgh Steelers,Tennessee Titans,Tennessee Titans,117,Pittsburgh Steelers,-138
+23,2026-12-26 07:45:18 EST,08abdb683fcb6d77f66baed136f47283,2027-1-3,16:5,Las Vegas Raiders,Arizona Cardinals,Arizona Cardinals,139,Las Vegas Raiders,-165
+24,2026-12-26 07:45:18 EST,e7820b1226edbb1ef1fddce6b20f963d,2027-1-3,16:5,Philadelphia Eagles,San Francisco 49ers,Philadelphia Eagles,900,San Francisco 49ers,-1580
+25,2026-12-26 07:45:18 EST,12089441cea51add4694cdde98b4a5b7,2027-1-3,16:25,Detroit Lions,Chicago Bears,Detroit Lions,151,Chicago Bears,-180
+26,2026-12-26 07:45:18 EST,f62dba1e231083f489c391271a1f171c,2027-1-3,20:20,Denver Broncos,New England Patriots,New England Patriots,137,Denver Broncos,-163
+27,2026-12-26 07:45:18 EST,37bc346543da471e067b695b862ccfe9,2027-1-4,20:15,Houston Texans,Green Bay Packers,Houston Texans,182,Green Bay Packers,-218
